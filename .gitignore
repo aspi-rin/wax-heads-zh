@@ -1,0 +1,4 @@
+/dist/
+*.pck*
+.DS_Store
+/wax-heads-zh
